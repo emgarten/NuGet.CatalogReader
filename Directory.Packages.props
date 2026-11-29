@@ -6,7 +6,7 @@
   <ItemGroup Label="Product">
     <PackageVersion Include="McMaster.Extensions.CommandLineUtils" Version="5.1.0" />
     <PackageVersion Include="Newtonsoft.Json" Version="13.0.4" />
-    <PackageVersion Include="NuGet.Protocol" Version="7.9.0" />
+    <PackageVersion Include="NuGet.Protocol" Version="8.0.0" />
   </ItemGroup>
 
   <ItemGroup Label="Analyzers">
